@@ -1,5 +1,6 @@
 ---
 theme: default
+colorSchema: light
 background: white
 title: プレゼンテーションタイトル
 info: |
